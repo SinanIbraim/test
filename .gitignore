@@ -1,0 +1,17 @@
+.venv/
+.pytest_cache/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Generated training/evaluation artifacts
+run/experiments/
+run/session_logs/
+Semi-working/run_snapshot/
+Working safe_mlhb/run_snapshot/
+
+# Local result artifacts
+results/**/model_checkpoint.zip
+results/**/tensorboard/
+results/**/videos/
+results/**/live_recordings/
