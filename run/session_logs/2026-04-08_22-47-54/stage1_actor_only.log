@@ -1,0 +1,7 @@
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+╭─ Unrecognized options ───────────────────────────────╮
+│ Unrecognized options: False, False, True             │
+│ ──────────────────────────────────────────────────── │
+│ For full helptext, run run/train_safe_mhlb.py --help │
+╰──────────────────────────────────────────────────────╯

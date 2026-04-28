@@ -1,0 +1,15 @@
+[
+  {
+    "episode_cost": 4.828061195929816,
+    "episode_index": 0,
+    "episode_length": 39,
+    "episode_return": -55.69734779000282,
+    "episode_seed": 203,
+    "hard_violation": true,
+    "mean_step_cost": 0.12379644092127734,
+    "min_obstacle_clearance": -0.007014817222488071,
+    "mode": "periodic_eval",
+    "seed": 203,
+    "success": false
+  }
+]

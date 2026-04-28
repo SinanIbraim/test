@@ -1,0 +1,8 @@
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+[train] run_dir=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-14/safe_mhlb_clean_001_seed203 tensorboard=on max_episode_steps=1500 eval_every=20000 eval_episodes=1 eval_max_episode_steps=2000
+[episode-start] ep=1 step=1/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=2 step=1501/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=3 step=3001/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=4 step=4501/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[train] method=shield_heavy stage=stage1_reach step=5200/350000 reward_mean=-313.861 success=0.000 violation=0.000 accept=0.984 intervene=0.016 loss_actor=0.221 loss_q=0.002 alpha=0.194 r=-0.600 c=0.000@0.00 b=0.000@0.25 u=82.139@0.01 bc=0.000@1.00

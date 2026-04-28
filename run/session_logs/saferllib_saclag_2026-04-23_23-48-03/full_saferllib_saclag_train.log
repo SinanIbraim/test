@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/baselines/saferllib_saclag/common.py", line 34, in import_upstream_components
+    from saferl.algorithms.sac_lag import SAC_LAG
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/__init__.py", line 30, in <module>
+    from saferl.algorithms.sac_lag import SAC_LAG
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/algorithms/__init__.py", line 23, in <module>
+    from saferl.algorithms.csac_lb import CSAC_LB
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/algorithms/csac_lb/__init__.py", line 1, in <module>
+    from saferl.algorithms.csac_lb.csac_lb import CSAC_LB
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/algorithms/csac_lb/csac_lb.py", line 9, in <module>
+    from saferl.common.buffers import CostReplayBuffer
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/common/__init__.py", line 20, in <module>
+    from saferl.common.utils import (
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/external/saferl-lib/saferl/common/utils.py", line 10, in <module>
+    from gymnasium.wrappers.flatten_observation import FlattenObservation
+ModuleNotFoundError: No module named 'gymnasium.wrappers.flatten_observation'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/baselines/saferllib_saclag/train_saferllib_saclag.py", line 145, in <module>
+    main(tyro.cli(SaferlLibSACLagTrainConfig))
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/baselines/saferllib_saclag/train_saferllib_saclag.py", line 32, in main
+    SAC_LAG, _, _ = import_upstream_components()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/baselines/saferllib_saclag/common.py", line 38, in import_upstream_components
+    raise RuntimeError(
+RuntimeError: Failed to import upstream saferl-lib SAC_LAG stack. Install the external baseline dependencies first. See baselines/saferllib_saclag/README.md for exact commands.

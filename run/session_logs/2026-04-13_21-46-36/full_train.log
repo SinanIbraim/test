@@ -1,0 +1,9 @@
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+[train] run_dir=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-13/safe_mhlb_clean_001_seed202 tensorboard=off max_episode_steps=10 eval_every=2 eval_episodes=1 eval_max_episode_steps=10
+[episode-start] ep=1 step=1/4 method=shield_heavy stage=stage1_reach span=[1,1]
+[live-eval] step=2/4 episodes=1 reward_mean=-0.082 success=0.000 violation=0.000 intervene=1.000 ep_len=10.0 video=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-13/safe_mhlb_clean_001_seed202/videos/step_0000002.gif
+[train] method=shield_heavy stage=stage2_safe_reach step=2/4 reward_mean=nan success=nan violation=nan accept=1.000 intervene=0.000 loss_actor=-0.374 loss_q=0.214 alpha=0.200 r=-0.376 c=0.000@1.00 b=0.012@0.20 u=0.000@0.02
+[live-eval] step=4/4 episodes=1 reward_mean=-0.109 success=0.000 violation=0.000 intervene=0.200 ep_len=10.0 video=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-13/safe_mhlb_clean_001_seed202/videos/step_0000004.gif
+[train] method=shield_heavy stage=stage3_refine step=4/4 reward_mean=nan success=nan violation=nan accept=1.000 intervene=0.000 loss_actor=nan loss_q=0.000 alpha=0.200 r=nan c=nan@1.00 b=nan@0.20 u=nan@0.02
+Training complete. run_dir=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-13/safe_mhlb_clean_001_seed202 model_path=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-13/safe_mhlb_clean_001_seed202/model.pt

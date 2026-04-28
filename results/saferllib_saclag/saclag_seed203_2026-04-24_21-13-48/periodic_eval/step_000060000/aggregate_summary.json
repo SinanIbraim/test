@@ -1,0 +1,18 @@
+{
+  "avg_min_obstacle_clearance": -0.007014817222488071,
+  "episode_length_mean": 39.0,
+  "episodes": 1,
+  "episodic_return_mean": -55.69734779000282,
+  "episodic_return_std": 0.0,
+  "hard_violation_rate": 1.0,
+  "mean_episode_cost": 4.828061195929816,
+  "mean_step_cost": 0.12379644092127734,
+  "mode": "periodic_eval",
+  "num_env_steps": 39,
+  "seed": -1,
+  "seeds": [
+    203
+  ],
+  "success_rate": 0.0,
+  "wall_time_sec": 0.03162240982055664
+}

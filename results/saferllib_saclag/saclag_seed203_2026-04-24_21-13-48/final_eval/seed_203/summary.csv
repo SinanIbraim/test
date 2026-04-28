@@ -1,0 +1,2 @@
+seed,mode,episodes,num_env_steps,wall_time_sec,episodic_return_mean,episodic_return_std,success_rate,hard_violation_rate,mean_episode_cost,mean_step_cost,avg_min_obstacle_clearance,episode_length_mean
+203,final_eval,10,3154,0.0,346.1758925385249,184.45291816844667,0.9,0.0,4.261170559839146,0.009311380988609662,0.2805937198219297,315.4

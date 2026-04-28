@@ -1,0 +1,10 @@
+{
+  "algorithm": "SAC_LAG",
+  "baseline": "saferllib_saclag",
+  "hard_violation_source": "info['is_in_high_cost_area']",
+  "reward_source": "wrapped env reward (unchanged)",
+  "success_source": "info['is_success'] -> info['success']",
+  "training_cost_source": "info['safety_cost'] -> info['cost'][0]",
+  "upstream_patch_required": false,
+  "upstream_repo": "https://github.com/nrgrp/saferl-lib"
+}

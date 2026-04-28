@@ -1,0 +1,38 @@
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12090). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[train] run_dir=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-09/safe_mhlb_clean_005_seed202 tensorboard=on max_episode_steps=1500 eval_every=2000 eval_episodes=1 eval_max_episode_steps=1500
+[train] method=shield_heavy stage=stage1_reach step=1200/6000 reward_mean=nan success=nan violation=nan accept=1.000 intervene=0.000 loss_actor=-0.644 loss_q=0.002 alpha=0.194 r=-0.644 c=0.000@0.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage1_reach step=1400/6000 reward_mean=nan success=nan violation=nan accept=1.000 intervene=0.000 loss_actor=-0.725 loss_q=0.001 alpha=0.188 r=-0.725 c=0.000@0.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage1_reach step=1600/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-0.801 loss_q=0.003 alpha=0.183 r=-0.801 c=0.000@0.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage1_reach step=1800/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-0.885 loss_q=0.005 alpha=0.177 r=-0.885 c=0.000@0.00 b=0.000@0.00 u=0.000@0.00
+[live-eval] step=2000/6000 episodes=1 reward_mean=-312.637 success=0.000 violation=0.000 intervene=0.000 ep_len=1500.0
+[train] method=shield_heavy stage=stage1_reach step=2000/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-0.955 loss_q=0.002 alpha=0.172 r=-0.955 c=0.000@0.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=2200/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.036 loss_q=0.004 alpha=0.167 r=-1.036 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=2400/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.130 loss_q=0.001 alpha=0.162 r=-1.130 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=2600/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.208 loss_q=0.006 alpha=0.157 r=-1.208 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=2800/6000 reward_mean=-305.653 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.287 loss_q=0.001 alpha=0.153 r=-1.287 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=3000/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.342 loss_q=0.001 alpha=0.148 r=-1.342 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=3200/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.408 loss_q=0.001 alpha=0.144 r=-1.408 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=3400/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.501 loss_q=0.008 alpha=0.140 r=-1.501 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=3600/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.584 loss_q=0.001 alpha=0.135 r=-1.584 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=3800/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.662 loss_q=0.007 alpha=0.131 r=-1.662 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[live-eval] step=4000/6000 episodes=1 reward_mean=-307.810 success=0.000 violation=0.000 intervene=0.000 ep_len=1500.0
+[train] method=shield_heavy stage=stage2_safe_reach step=4000/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.718 loss_q=0.020 alpha=0.128 r=-1.718 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=4200/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.788 loss_q=0.012 alpha=0.124 r=-1.788 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=4400/6000 reward_mean=-306.046 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.869 loss_q=0.001 alpha=0.120 r=-1.869 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=4600/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.787 loss_q=0.005 alpha=0.117 r=-1.787 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=4800/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.896 loss_q=0.001 alpha=0.113 r=-1.896 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage2_safe_reach step=5000/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.983 loss_q=0.001 alpha=0.110 r=-1.983 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage3_refine step=5200/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-1.969 loss_q=0.001 alpha=0.107 r=-1.969 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage3_refine step=5400/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-2.055 loss_q=0.001 alpha=0.103 r=-2.055 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage3_refine step=5600/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-2.098 loss_q=0.003 alpha=0.100 r=-2.098 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[train] method=shield_heavy stage=stage3_refine step=5800/6000 reward_mean=-306.503 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-2.162 loss_q=0.002 alpha=0.097 r=-2.162 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+[live-eval] step=6000/6000 episodes=1 reward_mean=-304.407 success=0.000 violation=0.000 intervene=0.000 ep_len=1500.0
+[train] method=shield_heavy stage=stage3_refine step=6000/6000 reward_mean=-304.761 success=0.000 violation=0.000 accept=1.000 intervene=0.000 loss_actor=-2.204 loss_q=0.001 alpha=0.094 r=-2.204 c=0.000@1.00 b=0.000@0.00 u=0.000@0.00
+X Error of failed request:  BadWindow (invalid Window parameter)
+  Major opcode of failed request:  15 (X_QueryTree)
+  Resource id in failed request:  0x640035e
+  Serial number of failed request:  4464
+  Current serial number in output stream:  4464

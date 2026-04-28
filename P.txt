@@ -1,0 +1,3 @@
+- Barrier safe RL: + 2 SOTAs, 2-3 envs -> contact Daniel, submit to Q1
+- Converse RL: aggregate all, restyle, submit to NIPS
+- Anything else for NIPS

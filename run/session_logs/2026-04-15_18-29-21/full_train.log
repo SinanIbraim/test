@@ -1,0 +1,18 @@
+/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/.venv/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+[train] run_dir=/home/aida-conv/Desktop/Sinan/Calf_barrier_clean/run/experiments/2026-04-15/safe_mhlb_clean_002_seed203 tensorboard=on max_episode_steps=1500 eval_every=20000 eval_episodes=1 eval_max_episode_steps=2000
+[episode-start] ep=1 step=1/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=2 step=1501/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=3 step=1536/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=4 step=3036/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=5 step=3095/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[episode-start] ep=6 step=4595/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[train] method=shield_heavy stage=stage1_reach step=5200/350000 reward_mean=-133.517 success=0.000 violation=0.400 accept=0.988 intervene=0.012 loss_actor=0.122 loss_q=0.012 alpha=0.194 r=-0.591 c=0.000@0.00 b=0.002@0.25 u=71.264@0.01 bc=0.000@1.00
+[train] method=shield_heavy stage=stage1_reach step=5400/350000 reward_mean=-133.517 success=0.000 violation=0.400 accept=0.988 intervene=0.012 loss_actor=-0.122 loss_q=0.003 alpha=0.188 r=-0.750 c=0.000@0.00 b=0.004@0.25 u=62.681@0.01 bc=0.000@1.00
+[train] method=shield_heavy stage=stage1_reach step=5600/350000 reward_mean=-133.517 success=0.000 violation=0.400 accept=1.000 intervene=0.000 loss_actor=-0.020 loss_q=0.003 alpha=0.183 r=-0.855 c=0.000@0.00 b=0.005@0.25 u=83.390@0.01 bc=0.000@1.00
+[train] method=shield_heavy stage=stage1_reach step=5800/350000 reward_mean=-133.517 success=0.000 violation=0.400 accept=1.000 intervene=0.000 loss_actor=-0.228 loss_q=0.003 alpha=0.177 r=-1.020 c=0.000@0.00 b=0.006@0.25 u=79.046@0.01 bc=0.000@1.00
+[train] method=shield_heavy stage=stage1_reach step=6000/350000 reward_mean=-133.517 success=0.000 violation=0.400 accept=1.000 intervene=0.000 loss_actor=0.048 loss_q=0.008 alpha=0.172 r=-1.057 c=0.000@0.00 b=0.005@0.25 u=110.370@0.01 bc=0.000@1.00
+[episode-start] ep=7 step=6095/350000 method=shield_heavy stage=stage1_reach span=[1,116666]
+[train] method=shield_heavy stage=stage1_reach step=6200/350000 reward_mean=-166.196 success=0.000 violation=0.333 accept=1.000 intervene=0.000 loss_actor=0.632 loss_q=0.003 alpha=0.167 r=-1.098 c=0.000@0.00 b=0.006@0.25 u=161.875@0.01 bc=0.109@1.00
+[train] method=shield_heavy stage=stage1_reach step=6400/350000 reward_mean=-166.196 success=0.000 violation=0.333 accept=1.000 intervene=0.000 loss_actor=0.514 loss_q=0.017 alpha=0.162 r=-1.185 c=0.000@0.00 b=0.005@0.25 u=169.713@0.01 bc=0.000@1.00
+[train] method=shield_heavy stage=stage1_reach step=6600/350000 reward_mean=-166.196 success=0.000 violation=0.333 accept=1.000 intervene=0.000 loss_actor=0.319 loss_q=0.013 alpha=0.157 r=-1.295 c=0.000@0.00 b=0.009@0.25 u=158.882@0.01 bc=0.022@1.00

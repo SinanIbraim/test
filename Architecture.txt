@@ -1,0 +1,36 @@
+flowchart TD
+    A["obs_t from env"] --> B["Actor pi(a|s): sample a_rl"]
+    A --> C["MPC nominal controller: a_safe"]
+    A --> D["Safety critic C_h(s,a_rl), h in 1,4,8"]
+    A --> E["Lyapunov critic U_h(s,a_rl), U_h(s,a_safe)"]
+    A --> F["Barrier critic B_h(s,a_rl) optional"]
+    A --> G["Adapter geometry margin h_min"]
+    D --> H{"ActionFilter gate"}
+    E --> H
+    G --> H
+    C --> H
+    B --> H
+    H -->|accept| I["a_exec = a_rl"]
+    H -->|reject/intervene| J["a_exec = a_safe"]
+    I --> K["env.step(a_exec)"]
+    J --> K
+    K --> L[("Replay buffer: obs, action, reward, next_obs, done, info+decision")]
+    L --> M["Reward TD target -> twin reward critics Q1,Q2"]
+    L --> N["N-step targets -> Lyapunov critics U_h"]
+    L --> O["N-step conservative targets -> Safety critics C_h"]
+    L --> P["N-step min-margin targets -> Barrier critics B_h optional"]
+    M --> R["Actor loss: alpha logpi - Q + λu U + λc C + λb barrier_violation"]
+    N --> R
+    O --> R
+    P --> R
+    R --> S["Update actor"]
+    M --> T["Update reward critics"]
+    N --> U["Update Lyapunov critics"]
+    O --> V["Update safety critics"]
+    P --> W["Update barrier critics"]
+    U --> X["Dual update λu"]
+    V --> Y["Dual update λc"]
+    W --> Z["Dual update λb"]
+    T --> AA["Soft-update target networks"]
+    V --> AA
+    W --> AA

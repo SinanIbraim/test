@@ -1,0 +1,2 @@
+seed,episode_seed,episode_index,mode,episode_return,episode_cost,mean_step_cost,episode_length,success,hard_violation,min_obstacle_clearance
+203,203,0,periodic_eval,-14.55367848277092,18.22525161972352,0.15062191421259105,121,False,True,-0.0011189813661576658
